@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+        <!-- Base application theme -->
+        <style name="Theme.WhackAMole" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+            <item name="android:windowBackground">#000000</item>
+            <item name="android:textColor">#FFFFFF</item>
+            <item name="android:buttonStyle">@style/BlackButton</item>
+        </style>
+
+        <style name="BlackButton" parent="Widget.MaterialComponents.Button">
+            <item name="android:backgroundTint">#444444</item>
+            <item name="android:textColor">#FFFFFF</item>
+        </style>
+</resources>
